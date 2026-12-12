@@ -1,0 +1,8 @@
+{
+  "name": "Timberline VR",
+  "description": "Low-poly first-person bow and arrow hunting game for Meta Quest with an exportable native OpenXR Android project and live 3D playtest simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
